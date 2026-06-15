@@ -1,0 +1,1314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Jungle Alchemy — 7-Day Retreat in Costa Rica | Jan 2027</title>
+  <meta name="description" content="A 7-day immersive retreat in Uvita, Costa Rica. Yoga, breathwork, cacao ceremony, waterfall adventures & jungle feasts. January 8–15, 2027. Hosted by Beau Winn.">
+  <meta name="theme-color" content="#214437">
+  <!-- Open Graph -->
+  <meta property="og:type"        content="website">
+  <meta property="og:title"       content="Jungle Alchemy — 7-Day Retreat in Costa Rica">
+  <meta property="og:description" content="A 7-day immersive retreat in Uvita, Costa Rica. Yoga, breathwork, cacao ceremony, waterfall adventures & jungle feasts. January 8–15, 2027.">
+  <meta property="og:image"       content="Jungle%20Alchemy/IMG_5906.JPG">
+  <meta property="og:url"         content="">
+  <!-- Twitter Card -->
+  <meta name="twitter:card"        content="summary_large_image">
+  <meta name="twitter:title"       content="Jungle Alchemy — 7-Day Retreat in Costa Rica">
+  <meta name="twitter:description" content="A 7-day immersive retreat in Uvita, Costa Rica. Jan 8–15, 2027. Hosted by Beau Winn.">
+  <meta name="twitter:image"       content="Jungle%20Alchemy/IMG_5906.JPG">
+  <link rel="preload" as="image" href="IMG_5906.JPG">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;700&family=Fraunces:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700&family=Nunito:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400;1,700&display=swap" rel="stylesheet">
+  <style>
+    /* ================================================================
+       DESIGN TOKENS
+    ================================================================ */
+    :root {
+      --cream:        #FFF8F0;
+      --cream-dark:   #F0E4D0;
+      --linen:        #F5EDE0;
+      --parchment:    #FAF6F1;
+      --bark:         #1E100A;
+      --bark-mid:     #4A3020;
+      --bark-light:   #6B4F38;
+
+      --forest:       #214437;
+      --green-deep:   #1E4010;
+      --green-mid:    #4A7C23;
+      --green-light:  #6B9B37;
+      --green-sage:   #8FBA5E;
+      --green-pale:   #D4EDB8;
+
+      /* Single warm accent — refined terracotta */
+      --terra:        #A84F38;
+      --terra-mid:    #C86650;
+      --terra-pale:   #EDD8CF;
+
+      /* Legacy tokens kept for dark-section elements */
+      --orange:       #C84B17;
+      --orange-warm:  #A84F38;
+      --orange-bright:#C86650;
+
+      --mango:        #FFB42E;
+      --mango-light:  #FFCF6B;
+      --yellow:       #F5D460;
+      --yellow-bg:    #FFF8E0;
+
+      --blue:         #1B82E8;
+      --blue-light:   #4BA8F5;
+      --blue-dark:    #0D5BB5;
+
+      --terracotta:   #A84F38;
+      --salmon:       #EBAA98;
+      --sand:         #EDD8B8;
+      --amber:        #C86A10;
+
+      --space-section: 9rem;
+      --radius-card:   1rem;
+      --ease-out:      cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    /* ================================================================
+       RESET & BASE
+    ================================================================ */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; font-size: 16px; }
+    body {
+      font-family: 'Nunito', sans-serif;
+      background-color: var(--cream);
+      color: var(--bark);
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      overflow-x: hidden;
+      line-height: 1.6;
+    }
+    ::selection { background: rgba(168,79,56,0.18); color: var(--bark); }
+    img { max-width: 100%; display: block; }
+    a { text-decoration: none; }
+
+    /* ================================================================
+       UTILITY
+    ================================================================ */
+    .section-label {
+      display: inline-block;
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.32em;
+      text-transform: uppercase;
+      color: #E16E3A;
+      margin-bottom: 1.25rem;
+    }
+    .section-label--light { color: #E16E3A; }
+    .section-label--blue  { color: #E16E3A; }
+    .section-label--green { color: #E16E3A; }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.875rem 2.125rem;
+      border-radius: 3rem;
+      font-family: 'Nunito', sans-serif;
+      font-size: 0.9375rem;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      text-decoration: none;
+      border: none;
+      cursor: pointer;
+      transition: transform 0.25s var(--ease-out), box-shadow 0.25s var(--ease-out), background 0.2s ease;
+    }
+    .btn--primary { background: #E16E3A; color: var(--cream); }
+    .btn--primary:hover { background: #c45a28; transform: translateY(-3px); box-shadow: 0 12px 32px rgba(225,110,58,0.35); }
+    .btn--mango { background: var(--terra); color: var(--cream); }
+    .btn--mango:hover { background: var(--terra-mid); transform: translateY(-3px); box-shadow: 0 10px 30px rgba(168,79,56,0.35); }
+    .btn--outline-light { background: transparent; color: var(--cream); border: 1.5px solid rgba(255,248,240,0.38); }
+    .btn--outline-light:hover { border-color: rgba(255,248,240,0.75); background: rgba(255,248,240,0.07); transform: translateY(-3px); }
+
+    /* ================================================================
+       SCROLL ANIMATIONS
+    ================================================================ */
+    .reveal { opacity: 0; transform: translateY(32px); transition: opacity 0.75s var(--ease-out), transform 0.75s var(--ease-out); }
+    .reveal.from-left  { transform: translateX(-32px); }
+    .reveal.from-right { transform: translateX(32px); }
+    .reveal.visible { opacity: 1; transform: translate(0,0); }
+    .stagger-1 { transition-delay: 0.08s; }
+    .stagger-2 { transition-delay: 0.16s; }
+    .stagger-3 { transition-delay: 0.24s; }
+    .stagger-4 { transition-delay: 0.32s; }
+    .stagger-5 { transition-delay: 0.40s; }
+    .stagger-6 { transition-delay: 0.48s; }
+
+    /* ================================================================
+       NAVIGATION
+    ================================================================ */
+    .nav {
+      position: fixed; inset: 0 0 auto; z-index: 200;
+      padding: 1.25rem 2.25rem;
+      display: flex; align-items: center; justify-content: space-between;
+      transition: padding 0.4s var(--ease-out), background 0.4s ease, box-shadow 0.4s ease;
+    }
+    .nav.is-scrolled {
+      padding: 0.875rem 2.25rem;
+      background: rgba(255,246,236,0.95);
+      backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+      box-shadow: 0 1px 0 rgba(42,26,18,0.07);
+    }
+    .nav__logo { display: flex; align-items: center; gap: 0.6rem; text-decoration: none; }
+    .nav__logo-img { height: 2.25rem; width: auto; display: block; }
+    .nav__logo-name {
+      font-family: 'Fraunces', serif;
+      font-size: 1rem; font-weight: 700;
+      color: var(--cream); letter-spacing: -0.01em;
+      transition: color 0.3s ease;
+    }
+    .nav__logo-name em { font-style: italic; font-weight: 300; color: var(--mango); transition: color 0.3s ease; }
+    .nav.is-scrolled .nav__logo-name { color: var(--bark); }
+    .nav.is-scrolled .nav__logo-name em { color: var(--terra); }
+    .nav__right { display: flex; align-items: center; gap: 2rem; }
+    .nav__links { display: flex; align-items: center; gap: 1.875rem; list-style: none; }
+    .nav__links a {
+      font-size: 0.9rem; font-weight: 600;
+      color: rgba(255,246,236,0.88); transition: color 0.25s ease; white-space: nowrap;
+    }
+    .nav.is-scrolled .nav__links a { color: var(--bark-mid); }
+    .nav__links a:hover { color: var(--mango) !important; }
+    .nav__cta {
+      padding: 0.55rem 1.25rem;
+      background: #E16E3A; color: var(--cream) !important;
+      border-radius: 3rem; font-family: 'Nunito', sans-serif;
+      font-size: 0.875rem; font-weight: 700;
+      text-decoration: none; white-space: nowrap;
+      transition: background 0.25s ease, transform 0.2s ease, box-shadow 0.2s ease;
+      display: inline-block;
+    }
+    .nav__cta:hover { background: #c45a28; transform: translateY(-2px); box-shadow: 0 6px 18px rgba(225,110,58,0.35); }
+    .nav__burger { display: none; flex-direction: column; gap: 5px; cursor: pointer; padding: 4px; }
+    .nav__burger span { display: block; width: 24px; height: 2px; background: var(--cream); border-radius: 2px; transition: background 0.3s ease; }
+    .nav.is-scrolled .nav__burger span { background: var(--bark); }
+
+    /* ================================================================
+       HERO
+    ================================================================ */
+    .hero {
+      position: relative; min-height: 90vh;
+      display: flex; align-items: center; overflow: hidden;
+    }
+    .hero__parallax {
+      position: absolute; inset: 0;
+      background-image: url('IMG_5906.JPG');
+      background-size: cover; background-position: center center;
+      will-change: transform;
+    }
+    .hero__overlay {
+      position: absolute; inset: 0;
+      background: linear-gradient(180deg, rgba(33,68,55,0.62) 0%, rgba(33,68,55,0.54) 50%, rgba(42,26,18,0.78) 100%);
+    }
+    .hero__fade {
+      position: absolute; bottom: 0; left: 0; right: 0; height: 200px;
+      background: linear-gradient(to bottom, transparent, var(--cream));
+      z-index: 1; pointer-events: none;
+    }
+    .hero__content {
+      position: relative; z-index: 2;
+      padding: 9rem 2.25rem 6rem;
+      width: 100%; max-width: 680px; margin: 0 0 0 4rem; text-align: left;
+    }
+    .hero__badge {
+      display: inline-flex; align-items: center; gap: 0.5rem;
+      background: #D9A95B; border: 2px solid #1E100A;
+      backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+      padding: 0.4rem 1rem; border-radius: 3rem;
+      font-size: 0.8125rem; font-weight: 700; color: var(--cream);
+      margin-bottom: 1.5rem;
+      opacity: 0; transform: translateY(14px); animation: heroFadeUp 0.8s 0.1s var(--ease-out) forwards;
+    }
+    .hero__badge-dot { width: 6px; height: 6px; background: var(--mango); border-radius: 50%; flex-shrink: 0; }
+    .hero__display {
+      display: flex; justify-content: flex-start;
+      margin-bottom: 1.25rem;
+      opacity: 0; transform: translateY(20px); animation: heroFadeUp 0.9s 0.3s var(--ease-out) forwards;
+    }
+    .hero__display img {
+      display: block;
+      width: min(24rem, 70vw); height: auto;
+    }
+    .hero__tagline {
+      font-size: clamp(1.125rem,2vw,1.5rem); font-style: italic; font-weight: 400;
+      color: rgba(255,246,236,0.88); margin-bottom: 1.75rem; letter-spacing: 0.01em;
+      opacity: 0; transform: translateY(14px); animation: heroFadeUp 0.8s 0.5s var(--ease-out) forwards;
+    }
+    .hero__body {
+      font-size: clamp(0.9375rem,1.5vw,1.0625rem); font-weight: 400;
+      color: rgba(255,246,236,0.78); max-width: 520px; margin: 0 0 2.25rem; line-height: 1.7;
+      opacity: 0; transform: translateY(14px); animation: heroFadeUp 0.8s 0.65s var(--ease-out) forwards;
+    }
+    .hero__actions .btn--primary { box-shadow: 0 0 0 2px #1E100A; }
+    .hero__actions .btn--primary:hover { box-shadow: 0 0 0 2px #1E100A, 0 12px 32px rgba(225,110,58,0.35); }
+    .hero__actions {
+      display: flex; align-items: center; justify-content: flex-start; gap: 1.5rem; flex-wrap: wrap;
+      opacity: 0; transform: translateY(14px); animation: heroFadeUp 0.8s 0.8s var(--ease-out) forwards;
+    }
+    .hero__link {
+      font-size: 0.9375rem; font-weight: 700;
+      color: rgba(255,246,236,0.8); text-decoration: none;
+      display: flex; align-items: center; gap: 0.375rem;
+      transition: color 0.25s ease, gap 0.25s ease;
+    }
+    .hero__link:hover { color: var(--cream); gap: 0.625rem; }
+    @keyframes heroFadeUp { to { opacity: 1; transform: translateY(0); } }
+    @keyframes fadeIn { to { opacity: 1; } }
+
+    /* ================================================================
+       MANIFESTO
+    ================================================================ */
+    .manifesto {
+      padding: var(--space-section) 2rem;
+      max-width: 860px; margin: 0 auto; text-align: center;
+    }
+    .manifesto__headline {
+      font-size: clamp(2.375rem,5.5vw,4.25rem); font-weight: 900;
+      line-height: 1.05; letter-spacing: -0.035em; color: var(--bark); margin-bottom: 2rem;
+    }
+    .manifesto__headline mark { background: none; color: #E16E3A; }
+    .point-wrap { display: inline-block; }
+    .point-line { display: block; width: 100%; height: 14px; margin-top: 4px; overflow: visible; }
+    .manifesto__body {
+      font-size: clamp(1.0625rem,1.5vw,1.1875rem); font-weight: 400;
+      line-height: 1.85; color: var(--bark-mid); max-width: 640px; margin: 0 auto;
+    }
+
+    /* ================================================================
+       PILLARS
+    ================================================================ */
+    .pillars__grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 1.25rem; }
+    .offerings__pillars {
+      max-width: 1100px; margin: 4rem auto 0;
+      padding-top: 3.5rem; border-top: 1px solid rgba(30,16,10,0.10);
+    }
+    .offerings__pillars .pillars__grid { max-width: none; }
+    .pillar {
+      border-radius: 0.5rem; padding: 2.75rem 2.5rem;
+      aspect-ratio: 1 / 1;
+      position: relative; overflow: hidden;
+      border: none;
+      background: var(--pillar-bg, #2F3B2E);
+      transition: transform 0.35s var(--ease-out), box-shadow 0.35s var(--ease-out);
+    }
+    .pillar:hover { transform: translateY(-6px); box-shadow: 0 20px 48px rgba(0,0,0,0.25); }
+    .pillar--1 { --pillar-bg: #2F3B2E; --pt: var(--cream); --pb: rgba(255,248,240,0.65); --pi: var(--terra); }
+    .pillar--2 { --pillar-bg: #2F3B2E; --pt: var(--cream); --pb: rgba(255,248,240,0.65); --pi: var(--terra); }
+    .pillar--3 { --pillar-bg: #2F3B2E; --pt: var(--cream); --pb: rgba(255,248,240,0.65); --pi: var(--terra); }
+    .pillar::after { display: none; }
+    .pillar__icon {
+      width: 2.5rem; height: 2.5rem; margin-bottom: 1.5rem;
+      color: var(--pi, var(--terra));
+    }
+    .pillar__icon svg { width: 100%; height: 100%; }
+    .pillar__title { font-size: 1.5rem; font-weight: 900; color: var(--pt, var(--bark)); letter-spacing: -0.025em; line-height: 1.1; margin-bottom: 0.875rem; }
+    .pillar__text { font-size: 0.9375rem; color: var(--pb, var(--bark-mid)); line-height: 1.75; }
+
+    /* ================================================================
+       FRAUNCES — DISPLAY & HEADLINE FONT
+    ================================================================ */
+    h1, h2, h3 { font-family: 'Fraunces', serif; }
+    .hero__display-jungle, .hero__display-alchemy,
+    .manifesto__headline, .offerings__headline,
+    .facilitator__name, .strip__headline,
+    .testimonials__headline, .gallery-section__headline,
+    .stat__number, .cta__headline, .pillar__title,
+    .footer__brand-name, .mobile-nav a {
+      font-family: 'Fraunces', serif;
+    }
+
+    /* ================================================================
+       OFFERINGS
+    ================================================================ */
+    .offerings { background: #E4E2D3; padding: var(--space-section) 2rem; position: relative; overflow: hidden; }
+    .offerings::before {
+      content: ''; position: absolute; top: -80px; right: -80px;
+      width: 320px; height: 320px; border-radius: 50%;
+      background: rgba(30,16,10,0.04); pointer-events: none;
+    }
+    .offerings__inner { max-width: 1200px; margin: 0 auto; position: relative; }
+    .offerings__header { text-align: center; margin-bottom: 4.5rem; }
+    .offerings__headline { font-size: clamp(2.125rem,4.5vw,3.5rem); font-weight: 900; color: var(--bark); letter-spacing: -0.035em; line-height: 1.05; }
+    .offerings__sub { font-size: 1.0625rem; color: var(--bark-mid); margin-top: 2.25rem; line-height: 1.65; }
+    /* Centered activity list */
+    .offerings__list {
+      list-style: none;
+      max-width: 860px;
+      margin: 0 auto;
+    }
+    .offerings__item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      padding: 2.5rem 0;
+      gap: 0.625rem;
+      border-bottom: 1px solid rgba(30,16,10,0.10);
+      transition: opacity 0.2s ease;
+    }
+    .offerings__item:last-child { border-bottom: none; }
+    .offerings__item:hover { opacity: 0.82; }
+    .offerings__item-icon {
+      width: 1.75rem; height: 1.75rem;
+      color: var(--terra); flex-shrink: 0;
+    }
+    .offerings__item-icon svg { width: 100%; height: 100%; }
+    .offerings__item-title {
+      font-family: 'Fraunces', serif;
+      font-size: clamp(1.625rem, 3vw, 2.25rem); font-weight: 900; letter-spacing: -0.03em;
+      color: var(--bark); line-height: 1.05;
+    }
+    .offerings__item-text {
+      font-size: 1rem; line-height: 1.72;
+      color: var(--bark-mid);
+      max-width: 500px;
+    }
+
+    /* ================================================================
+       FACILITATOR
+    ================================================================ */
+    .facilitator { padding: var(--space-section) 2rem; background: var(--cream); }
+    .facilitator__inner {
+      max-width: 1100px; margin: 0 auto;
+      display: grid; grid-template-columns: 1fr 1.2fr; gap: 5rem; align-items: start;
+    }
+    .facilitator__img-wrap {
+      position: relative;
+      margin: 0 auto;
+    }
+    .facilitator__accent {
+      position: absolute; bottom: -1.25rem; right: -1.25rem;
+      width: 50%; aspect-ratio: 1; background: var(--terra-pale);
+      border-radius: 1rem; z-index: -1; opacity: 0.55;
+    }
+    .facilitator__img {
+      width: 100%; aspect-ratio: 3/4; object-fit: cover; object-position: center 15%;
+      border-radius: 1rem; box-shadow: 0 16px 48px rgba(30,16,10,0.14);
+    }
+    .facilitator__label { color: var(--bark-light); }
+    .facilitator__name {
+      font-size: clamp(2.5rem,4.5vw,3.75rem); font-weight: 900;
+      line-height: 1.0; letter-spacing: -0.04em; color: var(--bark); margin-bottom: 0.5rem;
+    }
+    .facilitator__role { font-size: 1rem; font-weight: 600; color: var(--bark-mid); margin-bottom: 1.5rem; font-style: italic; }
+    .facilitator__bio { font-size: 1.075rem; line-height: 1.85; color: var(--bark-mid); margin-bottom: 1.375rem; }
+    .facilitator__quote {
+      background: var(--linen); border-left: 2.5px solid var(--terra);
+      border-radius: 0 0.75rem 0.75rem 0; padding: 1.25rem 1.5rem;
+      margin: 1.5rem 0 2.5rem; font-size: 1rem; line-height: 1.75;
+      color: var(--bark-mid); font-style: italic;
+    }
+    .tag {
+      padding: 0.4rem 1.05rem; border-radius: 3rem;
+      font-size: 0.8125rem; font-weight: 700;
+      background: var(--linen); color: var(--bark-mid); letter-spacing: 0.01em;
+    }
+
+    /* ================================================================
+       PHOTO STRIP
+    ================================================================ */
+    .strip { padding: var(--space-section) 0; overflow: hidden; background: var(--cream-dark); }
+    .strip__header { text-align: center; padding: 0 2rem; margin-bottom: 3.5rem; }
+    .strip__headline { font-size: clamp(2rem,4vw,3.25rem); font-weight: 900; letter-spacing: -0.035em; color: var(--bark); line-height: 1.05; }
+    .strip__track {
+      display: flex; gap: 1rem; padding: 0 3rem 1.5rem;
+      overflow-x: auto; scroll-snap-type: x mandatory;
+      scrollbar-width: none; cursor: grab; user-select: none;
+    }
+    .strip__track::-webkit-scrollbar { display: none; }
+    .strip__track.is-dragging { cursor: grabbing; }
+    .strip__item { flex: 0 0 auto; width: 340px; height: 470px; border-radius: 1rem; overflow: hidden; scroll-snap-align: start; }
+    .strip__item img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.55s var(--ease-out); pointer-events: none; }
+    .strip__item:hover img { transform: scale(1.06); }
+
+    /* ================================================================
+       TESTIMONIALS
+    ================================================================ */
+    /* ================================================================
+       WHAT'S INCLUDED
+    ================================================================ */
+    .included-section { background: #2F3A2E; padding: var(--space-section) 2rem; }
+    .included-section__inner { max-width: 900px; margin: 0 auto; }
+    .included-section__header { text-align: center; margin-bottom: 3.5rem; }
+    .included-section__headline { font-size: clamp(2.5rem,5vw,4rem); font-weight: 900; letter-spacing: -0.04em; color: var(--cream); line-height: 1.0; margin-bottom: 1rem; }
+    .included-section__sub { font-size: 1rem; color: rgba(255,248,240,0.55); line-height: 1.65; }
+    .included-card {
+      background: rgba(255,248,240,0.07); border-radius: 1rem;
+      padding: 2.25rem 2.5rem; margin-bottom: 1rem;
+    }
+    .included-card__title { font-family: 'Fraunces', serif; font-size: 1.125rem; font-weight: 900; color: var(--cream); margin-bottom: 1.5rem; }
+    .included-card__grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem 3rem; }
+    .included-item { display: flex; align-items: flex-start; gap: 0.625rem; font-size: 0.9375rem; color: rgba(255,248,240,0.82); line-height: 1.5; }
+    .included-item::before { content: '✓'; color: #E16E3A; font-weight: 700; flex-shrink: 0; }
+    .not-included-card { background: rgba(255,248,240,0.04); border-radius: 1rem; padding: 2.25rem 2.5rem; }
+    .not-included__row { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; align-items: center; }
+    .not-included-item { display: flex; align-items: flex-start; gap: 0.75rem; font-size: 0.9375rem; color: rgba(255,248,240,0.82); }
+    .not-included-item::before { content: '—'; color: rgba(255,248,240,0.35); flex-shrink: 0; }
+    .not-included__note { font-size: 0.9rem; color: rgba(255,248,240,0.45); line-height: 1.65; }
+    @media (max-width: 600px) {
+      .included-card__grid { grid-template-columns: 1fr; }
+      .not-included__row { grid-template-columns: 1fr; }
+    }
+
+    .testimonials { padding: var(--space-section) 2rem; background: var(--parchment); }
+    .testimonials__inner { max-width: 1200px; margin: 0 auto; }
+    .testimonials__header { text-align: center; margin-bottom: 4rem; }
+    .testimonials__headline {
+      font-size: clamp(2rem,4vw,3rem); font-weight: 900;
+      letter-spacing: -0.035em; color: var(--bark); line-height: 1.05;
+    }
+    .testimonials__sub { font-size: 0.9375rem; color: var(--bark-mid); margin-top: 1rem; line-height: 1.65; max-width: 560px; margin-left: auto; margin-right: auto; }
+    .testimonials__grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 1.5rem; }
+    .testimonial {
+      background: var(--cream); border-radius: var(--radius-card); padding: 1.25rem 2rem 2rem;
+      display: flex; flex-direction: column; gap: 1rem;
+      border: 1px solid rgba(30,16,10,0.07);
+      border-top: 3px solid var(--terra);
+      transition: transform 0.3s var(--ease-out), box-shadow 0.3s var(--ease-out);
+    }
+    .testimonial:nth-child(1),
+    .testimonial:nth-child(2),
+    .testimonial:nth-child(3) { --testimonial-accent: var(--terra); }
+    .testimonial:hover { transform: translateY(-4px); box-shadow: 0 14px 36px rgba(30,16,10,0.09); }
+    .testimonial__quote { font-size: 2rem; color: var(--terra); line-height: 0.75; font-weight: 900; margin-bottom: -0.25rem; }
+    .testimonial__text { font-size: 0.9625rem; line-height: 1.75; color: var(--bark-mid); flex: 1; }
+    .testimonial__author {
+      display: flex; align-items: center; gap: 0.75rem;
+      padding-top: 1.25rem;
+    }
+    .testimonial__avatar {
+      width: 2.5rem; height: 2.5rem; border-radius: 50%;
+      background: var(--terra-pale);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 0.75rem; font-weight: 800; color: var(--terra); flex-shrink: 0;
+      overflow: hidden;
+    }
+    .testimonial__avatar img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .testimonial__name { font-size: 0.9rem; font-weight: 800; color: var(--bark); }
+    .testimonial__handle { font-size: 0.8rem; color: var(--bark-light); }
+
+    /* ================================================================
+       GALLERY
+    ================================================================ */
+    .gallery-section { padding: var(--space-section) 2rem; background: var(--parchment); }
+    .gallery-section__inner { max-width: 1140px; margin: 0 auto; }
+    .gallery-section__header { max-width: 720px; margin-bottom: 3.5rem; }
+    .gallery-section__headline {
+      font-size: clamp(2.75rem,5.5vw,4.5rem); font-weight: 900;
+      letter-spacing: -0.04em; color: var(--bark); line-height: 1.0; margin-bottom: 1.5rem;
+    }
+    .gallery-section__body {
+      font-size: 1.0625rem; line-height: 1.85; color: var(--bark-mid); max-width: 600px;
+    }
+    .gallery-section__cta { margin-top: 3rem; }
+
+    /* ── SECTION DIVIDER ────────────────────────────────── */
+    .section-divider {
+      background: var(--parchment); padding: 0 2rem;
+      display: flex; justify-content: center;
+    }
+    .section-divider__inner {
+      display: flex; align-items: center; gap: 1.125rem;
+      max-width: 680px; width: 100%;
+    }
+    .section-divider__line {
+      flex: 1; height: 1px; background: var(--terra);
+      transform: scaleX(0);
+      transition: transform 1.25s cubic-bezier(0.16,1,0.3,1);
+    }
+    .section-divider__line--left  { transform-origin: right; }
+    .section-divider__line--right { transform-origin: left; transition-delay: 0.05s; }
+    .section-divider__gem {
+      width: 7px; height: 7px; border-radius: 1px;
+      background: var(--terra); flex-shrink: 0;
+      transform: rotate(45deg) scale(0);
+      transition: transform 0.55s 0.6s cubic-bezier(0.34,1.56,0.64,1);
+    }
+    .section-divider.is-visible .section-divider__line { transform: scaleX(1); }
+    .section-divider.is-visible .section-divider__gem  { transform: rotate(45deg) scale(1); }
+
+    /* ── VENUE PHOTO GRID ────────────────────────────────── */
+    .venue-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr;
+      grid-template-rows: 1fr 1fr;
+      gap: 0.875rem; height: 500px;
+      margin-bottom: 3.5rem;
+    }
+    .venue-grid__main { grid-row: 1 / 3; border-radius: 1rem; overflow: hidden; position: relative; }
+    .venue-grid__side { border-radius: 1rem; overflow: hidden; position: relative; }
+    .venue-grid__main img, .venue-grid__side img {
+      width: 100%; height: 100%; object-fit: cover; display: block;
+      transition: transform 0.55s var(--ease-out);
+    }
+    .venue-grid__main:hover img, .venue-grid__side:hover img { transform: scale(1.04); }
+    .venue-grid__caption {
+      position: absolute; bottom: 0; left: 0; right: 0;
+      padding: 2.5rem 1rem 0.875rem;
+      background: linear-gradient(to top, rgba(20,12,6,0.55), transparent);
+      font-size: 0.8rem; font-weight: 700; letter-spacing: 0.04em;
+      color: rgba(255,248,240,0.95); text-transform: uppercase;
+      pointer-events: none;
+    }
+
+    /* ── VENUE FEATURES ──────────────────────────────────── */
+    .venue-features {
+      display: grid; grid-template-columns: repeat(4,1fr);
+      gap: 2rem; padding-top: 3rem;
+      border-top: 1px solid rgba(30,16,10,0.08);
+      margin-bottom: 3rem;
+    }
+    .venue-feature__icon { width: 1.5rem; height: 1.5rem; color: var(--terra); margin-bottom: 0.75rem; }
+    .venue-feature__icon svg { width: 100%; height: 100%; }
+    .venue-feature__title {
+      font-family: 'Fraunces', serif;
+      font-size: 1.0625rem; font-weight: 900; letter-spacing: -0.02em;
+      color: var(--bark); margin-bottom: 0.4rem; line-height: 1.2;
+    }
+    .venue-feature__text { font-size: 0.875rem; line-height: 1.72; color: var(--bark-mid); }
+
+    @media (max-width: 900px) {
+      .venue-grid { grid-template-columns: 1fr 1fr; height: 360px; }
+    }
+    @media (max-width: 640px) {
+      .venue-grid { grid-template-columns: 1fr; grid-template-rows: 260px 180px 180px; height: auto; }
+      .venue-grid__main { grid-row: 1; }
+      .venue-features { grid-template-columns: 1fr; gap: 1.75rem; }
+    }
+
+    /* ================================================================
+       LIGHTBOX
+    ================================================================ */
+    .lightbox {
+      display: none; position: fixed; inset: 0; z-index: 500;
+      background: rgba(20,10,5,0.96); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+      align-items: center; justify-content: center;
+    }
+    .lightbox.is-open { display: flex; }
+    .lightbox__img {
+      max-width: 88vw; max-height: 84vh; border-radius: 0.5rem; object-fit: contain;
+      box-shadow: 0 30px 80px rgba(0,0,0,0.6); animation: lbIn 0.3s var(--ease-out);
+    }
+    @keyframes lbIn { from { opacity: 0; transform: scale(0.94); } to { opacity: 1; transform: scale(1); } }
+    .lightbox__btn {
+      position: absolute; width: 3rem; height: 3rem;
+      background: rgba(255,246,236,0.1); border: 1px solid rgba(255,246,236,0.18);
+      border-radius: 50%; color: var(--cream); font-size: 1.25rem;
+      display: flex; align-items: center; justify-content: center; cursor: pointer;
+      transition: background 0.2s ease, transform 0.2s ease;
+    }
+    .lightbox__btn:hover { background: rgba(255,246,236,0.22); transform: scale(1.1); }
+    .lightbox__close { top: 1.5rem; right: 1.5rem; }
+    .lightbox__prev  { top: 50%; left: 1.5rem; transform: translateY(-50%); }
+    .lightbox__next  { top: 50%; right: 1.5rem; transform: translateY(-50%); }
+    .lightbox__prev:hover { transform: translateY(-50%) scale(1.1); }
+    .lightbox__next:hover { transform: translateY(-50%) scale(1.1); }
+    .lightbox__counter {
+      position: absolute; bottom: 1.75rem; left: 50%; transform: translateX(-50%);
+      font-size: 0.75rem; font-weight: 700; letter-spacing: 0.15em; color: rgba(255,246,236,0.45);
+    }
+
+    /* ================================================================
+       STATS
+    ================================================================ */
+    .stats { background: var(--forest); padding: 4.5rem 2rem; }
+    .stats__inner {
+      max-width: 1000px; margin: 0 auto;
+      display: grid; grid-template-columns: repeat(3,1fr); gap: 2rem; text-align: center;
+    }
+    .stat__number {
+      font-size: clamp(2.25rem,4vw,3.5rem); font-weight: 900;
+      letter-spacing: -0.04em; line-height: 1; margin-bottom: 0.625rem;
+      color: #F0E4D0;
+    }
+    .stat__number--orange,
+    .stat__number--mango,
+    .stat__number--yellow,
+    .stat__number--blue   { color: #F0E4D0; }
+    .stat__label { font-size: 0.8125rem; font-weight: 600; color: rgba(240,228,208,0.6); letter-spacing: 0.05em; line-height: 1.4; }
+
+    /* ================================================================
+       CTA
+    ================================================================ */
+    .wave-divider {
+      background: var(--forest);
+      padding: 0; line-height: 0; overflow: hidden;
+    }
+    .wave-divider svg { display: block; width: 100%; height: 48px; }
+    .cta {
+      background: #2F3A2E;
+      padding: var(--space-section) 2rem; text-align: center;
+      position: relative; overflow: hidden;
+    }
+    .cta::before, .cta::after { display: none; }
+    .cta__inner { position: relative; z-index: 1; max-width: 680px; margin: 0 auto; }
+    .cta__headline {
+      font-size: clamp(2.5rem,5.5vw,4.5rem); font-weight: 900;
+      color: var(--cream); letter-spacing: -0.04em; line-height: 1.03; margin-bottom: 1.5rem;
+    }
+    .cta__headline em {
+      font-style: italic; color: #E06328; font-weight: 300;
+      display: inline-block;
+      animation: ctaPop 0.7s cubic-bezier(0.34,1.56,0.64,1) 0.4s both;
+    }
+    @keyframes ctaPop {
+      0%   { opacity: 0; transform: scale(0.6) translateY(12px); }
+      60%  { opacity: 1; transform: scale(1.08) translateY(-3px); }
+      100% { transform: scale(1) translateY(0); }
+    }
+    .cta__text { font-size: 1.0625rem; color: rgba(255,246,236,0.82); margin-bottom: 3rem; line-height: 1.75; }
+    .cta__actions { display: flex; gap: 0.875rem; justify-content: center; flex-wrap: wrap; }
+
+    /* ================================================================
+       FOOTER  — compact single-bar layout
+    ================================================================ */
+    footer {
+      background: #212A21;
+      padding: 2.25rem 2.25rem 1.75rem;
+    }
+    .footer__inner { max-width: 1400px; margin: 0 auto; }
+    .footer__row {
+      display: flex; align-items: center; justify-content: space-between; gap: 1.5rem;
+      padding-bottom: 2rem; border-bottom: 1px solid rgba(255,255,255,0.07);
+      margin-bottom: 1.5rem; flex-wrap: wrap;
+    }
+    .footer__brand { display: flex; align-items: center; gap: 0.875rem; }
+    .footer__logo-img { height: 3rem; width: auto; display: block; }
+    .footer__brand-name { font-size: 1.125rem; font-weight: 900; color: var(--cream); letter-spacing: -0.015em; line-height: 1.2; }
+    .footer__brand-sub  { font-size: 0.8125rem; color: rgba(255,246,236,0.42); margin-top: 0.125rem; }
+    .footer__actions { display: flex; align-items: center; gap: 1.125rem; flex-wrap: wrap; }
+    .footer__icon-link {
+      width: 2.25rem; height: 2.25rem;
+      display: flex; align-items: center; justify-content: center;
+      color: rgba(255,246,236,0.55); transition: color 0.2s ease;
+    }
+    .footer__icon-link:hover { color: var(--cream); }
+    .footer__icon-link svg { width: 1.5rem; height: 1.5rem; }
+    .footer__wave-btn {
+      width: 2.25rem; height: 2.25rem;
+      display: flex; align-items: center; justify-content: center;
+      transition: transform 0.25s ease, opacity 0.2s ease; flex-shrink: 0;
+      background: none; border: none; padding: 0;
+    }
+    .footer__wave-btn:hover { transform: scale(1.12); }
+    .footer__wave-btn svg { width: 2.5rem; height: 2.5rem; display: block; }
+    .footer__save-link {
+      font-size: 0.9375rem; font-weight: 700;
+      color: var(--orange-warm); transition: color 0.2s ease;
+    }
+    .footer__save-link:hover { color: var(--orange-bright); }
+    .footer__bottom {
+      display: flex; justify-content: space-between; align-items: center;
+      font-size: 0.775rem; color: rgba(255,246,236,0.28); flex-wrap: wrap; gap: 0.5rem;
+    }
+    .footer__tagline { font-style: italic; color: var(--mango); font-size: 0.9375rem; }
+
+    /* ================================================================
+       MOBILE NAV
+    ================================================================ */
+    .mobile-nav {
+      display: none; position: fixed; inset: 0; z-index: 190;
+      background: var(--cream); flex-direction: column;
+      align-items: center; justify-content: center; gap: 2rem;
+      opacity: 0; transition: opacity 0.3s ease;
+    }
+    .mobile-nav.is-open { display: flex; opacity: 1; }
+    .mobile-nav a { font-size: 2rem; font-weight: 900; color: var(--bark); letter-spacing: -0.03em; }
+    .mobile-nav a:hover { color: var(--orange-warm); }
+
+    /* ================================================================
+       RESPONSIVE
+    ================================================================ */
+    @media (max-width: 1024px) {
+      .masonry { grid-template-columns: repeat(3,1fr); }
+      .testimonials__grid { grid-template-columns: 1fr 1fr; }
+      .stats__inner { grid-template-columns: repeat(3,1fr); }
+      .facilitator__inner { gap: 3.5rem; }
+    }
+    @media (max-width: 768px) {
+      :root { --space-section: 5rem; }
+      .nav { padding: 1rem 1.25rem; }
+      .nav.is-scrolled { padding: 0.75rem 1.25rem; }
+      .nav__right { display: none; }
+      .nav__burger { display: flex; }
+      .hero__content { padding: 7rem 1.5rem 5rem; text-align: center; margin: 0 auto; }
+      .hero__badge { font-size: 0.6875rem; white-space: nowrap; padding: 0.35rem 0.875rem; }
+      .hero__display { justify-content: center; }
+      .hero__body { margin-left: auto; margin-right: auto; }
+      .hero__actions { justify-content: center; }
+      .pillars__grid { grid-template-columns: 1fr; }
+      .offerings__list { padding: 0 0.5rem; }
+      .offerings__pillars { margin-top: 3rem; padding-top: 3rem; }
+      .offerings__pillars .pillars__grid { grid-template-columns: 1fr; }
+      .facilitator__inner { grid-template-columns: 1fr; gap: 2.5rem; }
+      .facilitator__accent { display: none; }
+      .facilitator__img-wrap { max-width: 420px; margin: 0 auto; }
+      .masonry { grid-template-columns: repeat(2,1fr); }
+      .masonry__item, .masonry__item:nth-child(3n+1), .masonry__item:nth-child(5n+2) { height: 180px; }
+      .testimonials__grid { grid-template-columns: 1fr; }
+      .strip__item { width: 240px; height: 340px; }
+      .stats__inner { gap: 1.25rem; }
+      .cta__headline { padding: 0 0.5rem; }
+      .footer__row { flex-direction: column; align-items: flex-start; gap: 1.5rem; }
+      .footer__actions { width: 100%; justify-content: flex-start; }
+      .footer__bottom { flex-direction: column; align-items: flex-start; gap: 0.375rem; }
+    }
+    @media (max-width: 480px) {
+      :root { --space-section: 4rem; }
+      .hero__content { padding: 6rem 1.25rem 4rem; }
+      .masonry { grid-template-columns: repeat(2,1fr); }
+      .masonry__item, .masonry__item:nth-child(3n+1), .masonry__item:nth-child(5n+2) { height: 150px; }
+      .stats__inner { grid-template-columns: repeat(2,1fr); }
+      .stats__inner > div:last-child { grid-column: 1 / -1; }
+      .offerings__item { padding: 1.75rem 0; }
+      .offerings__item-text { max-width: 90%; }
+      .strip__item { width: 200px; height: 290px; }
+      .pillar { padding: 2.25rem 1.75rem; }
+      .testimonials__grid { gap: 1rem; }
+      .footer__actions { flex-wrap: wrap; gap: 1rem; }
+    }
+    @media (max-width: 375px) {
+      :root { --space-section: 3.5rem; }
+      .hero__content { padding: 5.5rem 1rem 3.5rem; }
+      .masonry { grid-template-columns: 1fr 1fr; gap: 0.375rem; }
+      .masonry__item, .masonry__item:nth-child(3n+1), .masonry__item:nth-child(5n+2) { height: 130px; }
+      .stats__inner { grid-template-columns: repeat(2,1fr); gap: 0.875rem; }
+    }
+    @media (hover: none) and (pointer: coarse) {
+      .nav__cta:hover, .hero__cta:hover, .cta__btn:hover { transform: none; }
+      .footer__save-link:hover { background: var(--orange-warm); }
+      .gallery-item:hover .gallery-item__overlay { opacity: 1; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="mainNav">
+    <a href="#" class="nav__logo">
+      <img src="logo-icon.png" alt="" class="nav__logo-img">
+      <span class="nav__logo-name">Jungle Alchemy</span>
+    </a>
+    <div class="nav__right">
+      <ul class="nav__links">
+        <li><a href="#about">The Vibe</a></li>
+        <li><a href="#included">What's Included</a></li>
+        <li><a href="#facilitator">Facilitator</a></li>
+        <li><a href="rooms.html">Discover the Location</a></li>
+      </ul>
+      <a href="https://calendly.com/beauwinn/jungle-alchemy-intro-call" target="_blank" rel="noopener" class="nav__cta">Save My Spot</a>
+    </div>
+    <div class="nav__burger" id="navBurger" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <div class="mobile-nav" id="mobileNav">
+    <a href="#about"       onclick="closeMobileNav()">The Vibe</a>
+    <a href="#included"    onclick="closeMobileNav()">What's Included</a>
+    <a href="#facilitator" onclick="closeMobileNav()">Facilitator</a>
+    <a href="rooms.html"   onclick="closeMobileNav()">Discover the Location</a>
+    <a href="https://calendly.com/beauwinn/jungle-alchemy-intro-call" target="_blank" rel="noopener"        onclick="closeMobileNav()">Save My Spot →</a>
+  </div>
+
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero__parallax" id="heroParallax"></div>
+    <div class="hero__overlay"></div>
+    <div class="hero__fade"></div>
+    <div class="hero__content">
+      <div class="hero__badge">
+        <span class="hero__badge-dot"></span>
+        7-day retreat &nbsp;·&nbsp; Uvita, Costa Rica &nbsp;·&nbsp; Jan 8–15, 2027
+      </div>
+      <span class="hero__display">
+        <img src="hero-alchemy.png" alt="Jungle Alchemy">
+      </span>
+      <p class="hero__tagline">Rejuvenation. Restoration. Adventure.</p>
+      <p class="hero__body">Seven days at a luxury retreat center in the Costa Rican jungle to reset, reconnect, and actually have fun. Yoga, meditation, surf, live music, waterfalls, and quality time with a genuinely good group of people.</p>
+      <div class="hero__actions">
+        <a href="https://calendly.com/beauwinn/jungle-alchemy-intro-call" target="_blank" rel="noopener" class="btn btn--primary">Save My Spot &nbsp;→</a>
+        <a href="#offerings" class="hero__link">See what we get up to &nbsp;↓</a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- MANIFESTO -->
+  <section class="manifesto" id="about">
+    <p class="section-label reveal">Your network is your net worth</p>
+    <h2 class="manifesto__headline reveal stagger-1">
+      The people are<br>the <span class="point-wrap"><mark>point.</mark><svg class="point-line" viewBox="0 0 200 16" fill="none" preserveAspectRatio="none" aria-hidden="true"><path d="M3,11 C38,3 75,14 115,8 C155,2 182,13 198,9" stroke="#1A1A1A" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+    </h2>
+    <p class="manifesto__body reveal stagger-2">
+      The more life moves onto screens, the rarer it gets to be in a room with people who actually get it. That's what this week is really about — a small group of purposeful, grounded people in the same place, building real connections that are getting harder to discover in modern life.
+    </p>
+    <p class="manifesto__body reveal stagger-3" style="margin-top: 1.5rem;">
+      Your network really is your net worth. Spending a week alongside others who are striving to be the best version of themselves could be one of the best investments you ever make. The friends you meet here are the kind you stay genuinely close with long after you fly back home.
+    </p>
+  </section>
+
+
+  <!-- OFFERINGS -->
+  <section class="offerings" id="offerings">
+    <div class="offerings__inner">
+      <div class="offerings__header">
+        <p class="section-label reveal">the good stuff</p>
+        <h2 class="offerings__headline reveal stagger-1">What we<br>get up to.</h2>
+        <p class="offerings__sub reveal stagger-2">A week of movement, stillness, singing, dancing, laughing, and lounging in a hammock. Experience it all.</p>
+      </div>
+      <ul class="offerings__list">
+
+        <li class="offerings__item reveal stagger-1">
+          <span class="offerings__item-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+              <circle cx="12" cy="12" r="4"/><line x1="12" y1="2" x2="12" y2="5"/><line x1="12" y1="19" x2="12" y2="22"/>
+              <line x1="2" y1="12" x2="5" y2="12"/><line x1="19" y1="12" x2="22" y2="12"/>
+              <line x1="4.9" y1="4.9" x2="7.1" y2="7.1"/><line x1="16.9" y1="16.9" x2="19.1" y2="19.1"/>
+              <line x1="19.1" y1="4.9" x2="16.9" y2="7.1"/><line x1="7.1" y1="16.9" x2="4.9" y2="19.1"/>
+            </svg>
+          </span>
+          <div>
+            <h3 class="offerings__item-title">Yoga &amp; Movement</h3>
+            <p class="offerings__item-text">Sunrise flows in the open air. All levels, all welcome, zero pressure.</p>
+          </div>
+        </li>
+
+        <li class="offerings__item reveal stagger-2">
+          <span class="offerings__item-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+              <circle cx="12" cy="12" r="1.5" fill="currentColor" stroke="none"/>
+              <circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="9.5"/>
+            </svg>
+          </span>
+          <div>
+            <h3 class="offerings__item-title">Meditation</h3>
+            <p class="offerings__item-text">Learn to still the fluctuations of the mind. Turns out it's kind of a superpower.</p>
+          </div>
+        </li>
+
+        <li class="offerings__item reveal stagger-3">
+          <span class="offerings__item-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+              <path d="M2 14Q5 8 9 12Q13 16 17 10Q19.5 7 22 9"/>
+              <path d="M2 19Q7 15 12 19Q17 23 22 19"/>
+            </svg>
+          </span>
+          <div>
+            <h3 class="offerings__item-title">Surfing</h3>
+            <p class="offerings__item-text">Catch warm Pacific waves, whether it's your first time or your hundredth.</p>
+          </div>
+        </li>
+
+        <li class="offerings__item reveal stagger-4">
+          <span class="offerings__item-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M9 18V7L20 4V15"/><circle cx="7" cy="18" r="2.5"/><circle cx="18" cy="15" r="2.5"/>
+            </svg>
+          </span>
+          <div>
+            <h3 class="offerings__item-title">Sound Journeys</h3>
+            <p class="offerings__item-text">Lie back, close your eyes, and let the bowls and gongs do their thing.</p>
+          </div>
+        </li>
+
+        <li class="offerings__item reveal stagger-1">
+          <span class="offerings__item-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <rect x="2" y="10" width="3" height="8" rx="1.5"/><rect x="7" y="6" width="3" height="12" rx="1.5"/>
+              <rect x="12" y="3" width="3" height="15" rx="1.5"/><rect x="17" y="6" width="3" height="12" rx="1.5"/>
+            </svg>
+          </span>
+          <div>
+            <h3 class="offerings__item-title">Live Music</h3>
+            <p class="offerings__item-text">Fireside jams, wholesome songs, and the kind of nights that will give you memories for years.</p>
+          </div>
+        </li>
+
+        <li class="offerings__item reveal stagger-2">
+          <span class="offerings__item-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 3Q18 11 18 15A6 6 0 0 1 6 15Q6 11 12 3Z"/>
+            </svg>
+          </span>
+          <div>
+            <h3 class="offerings__item-title">Waterfall Adventures</h3>
+            <p class="offerings__item-text">Trek into the jungle, explore beautiful waterfalls, and swim in hidden pools that will leave you feeling purified.</p>
+          </div>
+        </li>
+
+        <li class="offerings__item reveal stagger-3">
+          <span class="offerings__item-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="8.5" cy="12" r="4"/><path d="M12.5 12H22"/><path d="M19.5 9V12"/><path d="M22 9V14"/>
+            </svg>
+          </span>
+          <div>
+            <h3 class="offerings__item-title">Freedom &amp; Sovereignty Workshops</h3>
+            <p class="offerings__item-text">Easygoing talks on freedom, owning your life, and living on your own terms.</p>
+          </div>
+        </li>
+
+        <li class="offerings__item reveal stagger-4">
+          <span class="offerings__item-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79Z"/>
+            </svg>
+          </span>
+          <div>
+            <h3 class="offerings__item-title">Downtime</h3>
+            <p class="offerings__item-text">Nothing's packed too tight. Hammock time, creek swims, clear your mind. A retreat, not a bootcamp.</p>
+          </div>
+        </li>
+
+      </ul>
+
+      <div class="offerings__pillars">
+        <div class="pillars__grid">
+          <div class="pillar pillar--1 reveal stagger-1">
+            <div class="pillar__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22V13"/>
+                <path d="M12 13C14 9 20 7 20 11C20 15 14 16 12 13Z"/>
+                <path d="M12 17C10 13 4 11 4 15C4 19 10 20 12 17Z"/>
+              </svg>
+            </div>
+            <h3 class="pillar__title">Rejuvenation</h3>
+            <p class="pillar__text">Move your body, eat ridiculously good food, and flow through daily yoga or mobility. Build genuine strength, energy, and feel alive in your body.</p>
+          </div>
+          <div class="pillar pillar--2 reveal stagger-2">
+            <div class="pillar__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2C10 5.5 8 8 8 12C8 16.4 9.8 20 12 20C14.2 20 16 16.4 16 12C16 8 14 5.5 12 2Z"/>
+                <path d="M12 14C11 13 11 11 12 10C13 11 13 13 12 14Z" fill="currentColor" stroke="none"/>
+              </svg>
+            </div>
+            <h3 class="pillar__title">Restoration</h3>
+            <p class="pillar__text">Sound baths, breathwork, and plenty of space to genuinely unwind. Rest deep, breathe easy, and come home to yourself. The kind of reset that's hard to come by.</p>
+          </div>
+          <div class="pillar pillar--3 reveal stagger-3">
+            <div class="pillar__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M2 12Q5.5 6 9 12Q12.5 18 16 12Q18.5 8 22 10"/>
+                <path d="M2 18Q6 14 10 18Q14 22 18 18Q20 16 22 17"/>
+              </svg>
+            </div>
+            <h3 class="pillar__title">Adventure</h3>
+            <p class="pillar__text">Surf warm waves, swim under waterfalls, and say yes to the stuff that gets your heart going. The best stories live just past your comfort zone.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- PHOTO STRIP -->
+  <section class="strip">
+    <div class="strip__header">
+      <p class="section-label reveal">Your Retreat</p>
+      <h2 class="strip__headline reveal stagger-1">Feel it before<br>you arrive.</h2>
+    </div>
+    <div class="strip__track" id="stripTrack">
+      <div class="strip__item"><img src="Jungle%20Alchemy/674fcc00-c1cc-4c5c-9493-c1a564efb68f.jpg"  alt="Yoga class in open shala" loading="lazy" decoding="async"></div>
+      <div class="strip__item"><img src="sunset%20one.jpg"                                             alt="Jungle sunset" loading="lazy" decoding="async"></div>
+      <div class="strip__item"><img src="waterfall%201.jpg"                                            alt="Waterfall hike" loading="lazy" decoding="async"></div>
+      <div class="strip__item"><img src="sunset%202.jpg"                                               alt="Sunset views" loading="lazy" decoding="async"></div>
+      <div class="strip__item"><img src="Jungle%20Alchemy/IMG_0001.JPG"                               alt="Group dining" loading="lazy" decoding="async"></div>
+      <div class="strip__item"><img src="sunset%203.jpg"                                               alt="Evening sunset" loading="lazy" decoding="async"></div>
+      <div class="strip__item"><img src="Jungle%20Alchemy/537b544d-c612-4cd1-9f43-cf5761dde39c.JPG"  alt="Advanced yoga" loading="lazy" decoding="async"></div>
+      <div class="strip__item"><img src="Jungle%20Alchemy/IMG_5906.JPG"                               alt="Waterfall adventure" loading="lazy" decoding="async"></div>
+      <div class="strip__item"><img src="Jungle%20Alchemy/ec5a72e2-9245-4737-9517-4e2bc55686d3.JPG"  alt="Facilitator teaching" loading="lazy" decoding="async"></div>
+    </div>
+  </section>
+
+
+  <!-- GALLERY -->
+  <section class="gallery-section" id="location">
+    <div class="gallery-section__inner">
+
+      <div class="gallery-section__header reveal">
+        <p class="section-label">Where you'll stay</p>
+        <h2 class="gallery-section__headline">Your home<br>in the jungle.</h2>
+        <p class="gallery-section__body">We're staying at an award-winning eco-luxury retreat center tucked into the heart of Uvita. Open-air design, a 360-degree yoga deck above the canopy, gourmet organic meals, and beautifully crafted suites surrounded by jungle. It's the kind of place that slows you down the moment you arrive.</p>
+      </div>
+
+      <div class="venue-grid reveal stagger-1">
+        <div class="venue-grid__main">
+          <img src="yoga%20deck.jpg" alt="The yoga deck" loading="eager" decoding="async">
+          <div class="venue-grid__caption">The yoga deck</div>
+        </div>
+        <div class="venue-grid__side">
+          <img src="LUNA%201.png" alt="The suites" loading="lazy" decoding="async">
+          <div class="venue-grid__caption">The suites</div>
+        </div>
+        <div class="venue-grid__side">
+          <img src="home%205.jpg" alt="The center" loading="lazy" decoding="async">
+          <div class="venue-grid__caption">The center</div>
+        </div>
+      </div>
+
+      <div class="venue-features reveal stagger-2">
+        <div class="venue-feature">
+          <div class="venue-feature__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/>
+            </svg>
+          </div>
+          <h3 class="venue-feature__title">Eco-luxury suites</h3>
+          <p class="venue-feature__text">En-suite, air-conditioned rooms.</p>
+        </div>
+        <div class="venue-feature">
+          <div class="venue-feature__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+              <circle cx="12" cy="12" r="4"/><line x1="12" y1="2" x2="12" y2="5"/><line x1="12" y1="19" x2="12" y2="22"/>
+              <line x1="2" y1="12" x2="5" y2="12"/><line x1="19" y1="12" x2="22" y2="12"/>
+              <line x1="4.9" y1="4.9" x2="7.1" y2="7.1"/><line x1="16.9" y1="16.9" x2="19.1" y2="19.1"/>
+              <line x1="19.1" y1="4.9" x2="16.9" y2="7.1"/><line x1="7.1" y1="16.9" x2="4.9" y2="19.1"/>
+            </svg>
+          </div>
+          <h3 class="venue-feature__title">360° yoga deck</h3>
+          <p class="venue-feature__text">An open-air deck lifted right up into the canopy.</p>
+        </div>
+        <div class="venue-feature">
+          <div class="venue-feature__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <!-- leaves -->
+              <path d="M12 2 C11 4 9 5 9 5"/>
+              <path d="M12 2 C13 4 15 5 15 5"/>
+              <path d="M12 2 C12 5 12 6 12 6"/>
+              <!-- body -->
+              <ellipse cx="12" cy="14" rx="5" ry="6.5"/>
+              <!-- cross-hatch texture -->
+              <path d="M8.5 11 L15.5 11"/>
+              <path d="M8 13.5 L16 13.5"/>
+              <path d="M8.5 16 L15.5 16"/>
+              <path d="M10.5 9 L10.5 19.5"/>
+              <path d="M13.5 9 L13.5 19.5"/>
+            </svg>
+          </div>
+          <h3 class="venue-feature__title">Gourmet organic meals</h3>
+          <p class="venue-feature__text">Fresh, locally sourced food, prepared on site.</p>
+        </div>
+        <div class="venue-feature">
+          <div class="venue-feature__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2C8 2 4 6 4 10c0 5 8 12 8 12s8-7 8-12c0-4-4-8-8-8z"/>
+              <path d="M12 7 C13 9 15 10 16 12"/>
+            </svg>
+          </div>
+          <h3 class="venue-feature__title">Jungle &amp; ocean air</h3>
+          <p class="venue-feature__text">Surrounded by rainforest, minutes from the Pacific.</p>
+        </div>
+      </div>
+
+      <div class="gallery-section__cta reveal stagger-3">
+        <a href="rooms.html" class="btn btn--primary">Discover the Location &nbsp;→</a>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- WHAT'S INCLUDED -->
+  <section class="included-section" id="included">
+    <div class="included-section__inner">
+      <div class="included-section__header reveal">
+        <p class="section-label section-label--light">the details</p>
+        <h2 class="included-section__headline">What's included.</h2>
+        <p class="included-section__sub">From the moment you land, it's all taken care of.</p>
+      </div>
+      <div class="included-card reveal stagger-1">
+        <h3 class="included-card__title">Included</h3>
+        <div class="included-card__grid">
+          <div class="included-item">Accommodation for the week</div>
+          <div class="included-item">All meals</div>
+          <div class="included-item">Every activity</div>
+          <div class="included-item">Round-trip airport transfers</div>
+          <div class="included-item">Access to the Jungle Alchemy Community</div>
+          <div class="included-item">Pre-trip onboarding</div>
+          <div class="included-item">A welcome gift</div>
+          <div class="included-item">Photos &amp; videos from the week</div>
+        </div>
+      </div>
+      <div class="not-included-card reveal stagger-2">
+        <h3 class="included-card__title">Not included</h3>
+        <div class="not-included__row">
+          <div class="not-included-item">Flights to and from San José (SJO)</div>
+          <p class="not-included__note">That's the only thing you'll book yourself. We handle everything from the moment you arrive.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- FACILITATOR -->
+  <section class="facilitator" id="facilitator">
+    <div class="facilitator__inner">
+      <div class="facilitator__img-wrap reveal from-left">
+        <img src="Beau.png" alt="Beau Winn" class="facilitator__img" loading="lazy" decoding="async">
+        <div class="facilitator__accent"></div>
+      </div>
+      <div class="reveal from-right">
+        <p class="section-label facilitator__label">Your Host</p>
+        <h2 class="facilitator__name">Beau Winn</h2>
+        <p class="facilitator__role">Former Poker Pro → Yoga &amp; Meditation Teacher</p>
+        <p class="facilitator__bio">Hey, what's up, I'm Beau.</p>
+        <p class="facilitator__bio">I spent years grinding from the low stakes all the way to the highest levels of pro poker. I learned how to perform at my best and keep my cool when it counted most.</p>
+        <p class="facilitator__bio">But the real payoff came when I left my poker career behind for good, realizing it was leaving me unfulfilled, without real community, and yearning for more. I went traveling around the world, stumbled into yoga, meditation, nature, new friends, and my life changed forever. I've been able to cultivate a deeper sense of peace and purpose, and now I want to share it with the world.</p>
+        <p class="facilitator__bio">These days I'm all about helping people drop the armor, have a genuinely good time, and connect to something deeper. Jungle Alchemy is the trip I wished someone had invited me on, so I'm putting it on myself.</p>
+        <a href="https://calendly.com/beauwinn/jungle-alchemy-intro-call" target="_blank" rel="noopener" class="btn btn--primary">Book a Call with Beau</a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials">
+    <div class="testimonials__inner">
+      <div class="testimonials__header reveal">
+        <p class="section-label">in their words</p>
+        <h2 class="testimonials__headline">People who've worked with me.</h2>
+        <p class="testimonials__sub">This is the first time I'm running Jungle Alchemy as an open group. Here's what people have said about private retreats and meditation work with me so far.</p>
+      </div>
+      <div class="testimonials__grid">
+        <div class="testimonial reveal stagger-1">
+          <div class="testimonial__quote">"</div>
+          <p class="testimonial__text">Beau hosted a private retreat for my girlfriend and I in Uvita, Costa Rica and was an incredible host. He curated a holistic experience of yoga, meditation, waterfalls, etc. We both walked away feeling completely reset with a calm nervous system. I highly recommend him.</p>
+          <div class="testimonial__author">
+            <div class="testimonial__avatar"><img src="DR.jpg" alt="Dave Robinson"></div>
+            <div>
+              <div class="testimonial__name">Dave Robinson</div>
+              <div class="testimonial__handle">@itsdaverobinson</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial reveal stagger-2">
+          <div class="testimonial__quote">"</div>
+          <p class="testimonial__text">Beau's been such a blessing in my life. His meditations have been powerful in recalibrating my mind and helping me realign with my purpose and my talents. He's so loving and logical, and has an incredible balance of love and discipline. I highly recommend working with Beau &amp; checking out Costa Rica.</p>
+          <div class="testimonial__author">
+            <div class="testimonial__avatar"><img src="IMG_2740.jpg" alt="Johnson Xu" style="object-position: center top;"></div>
+            <div>
+              <div class="testimonial__name">Johnson Xu</div>
+              <div class="testimonial__handle">@movementhuman</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial reveal stagger-3">
+          <div class="testimonial__quote">"</div>
+          <p class="testimonial__text">Beau's meditation sessions completely allowed me to relax and calm my mind. I was able to get so much clarity around my purpose, life, love, and my priorities. I highly recommend coming to experience a session in person.</p>
+          <div class="testimonial__author">
+            <div class="testimonial__avatar"><img src="JON.jpg" alt="Jon Chenot"></div>
+            <div>
+              <div class="testimonial__name">Jon Chenot</div>
+              <div class="testimonial__handle">@aguabrah</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- DIVIDER -->
+
+
+
+
+  <!-- Curly divider between stats and CTA -->
+
+  <!-- CTA -->
+  <section class="cta" id="book">
+    <div class="cta__inner reveal">
+      <p class="section-label section-label--light">we keep the group small on purpose</p>
+      <h2 class="cta__headline">Want to come<br>hang with <em>us?</em></h2>
+      <p class="cta__text">Every spot is by application. Book a relaxed 30-minute call with Beau so he can become familiar with you, see if it's a fit, and walk through the details of what's included and the investment. Pura Vida.</p>
+      <div class="cta__actions">
+        <a href="https://calendly.com/beauwinn/jungle-alchemy-intro-call" target="_blank" rel="noopener" class="btn btn--primary">Book a Call with Beau</a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer__inner">
+      <div class="footer__row">
+        <div class="footer__brand">
+          <img src="logo-icon.png" alt="" class="footer__logo-img">
+          <div class="footer__brand-text">
+            <div class="footer__brand-name">Jungle Alchemy</div>
+            <div class="footer__brand-sub">Uvita, Costa Rica &nbsp;·&nbsp; Jan 8–15, 2027</div>
+          </div>
+        </div>
+        <div class="footer__actions">
+          <!-- Instagram -->
+          <a href="https://www.instagram.com/thebeauwinn/" target="_blank" rel="noopener" class="footer__icon-link" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+              <circle cx="12" cy="12" r="4"/>
+              <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+            </svg>
+          </a>
+          <!-- Primal logo -->
+          <a href="https://primal.net/beau" target="_blank" rel="noopener" class="footer__icon-link" aria-label="Primal">
+            <img src="primal%20net%20logo.png" alt="Primal" style="width:1.5rem;height:1.5rem;border-radius:50%;display:block;object-fit:cover;">
+          </a>
+          <a href="https://calendly.com/beauwinn/jungle-alchemy-intro-call" target="_blank" rel="noopener" class="footer__save-link">Save My Spot</a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>&copy; 2026 Jungle Alchemy &nbsp;·&nbsp; hosted by Beau Winn</span>
+        <span class="footer__tagline">Rejuvenation. Restoration. Adventure.</span>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- SCRIPTS -->
+  <script>
+    /* ── NAV ─────────────────────────────────────────────────── */
+    const nav = document.getElementById('mainNav');
+    const burger = document.getElementById('navBurger');
+    const mobileNav = document.getElementById('mobileNav');
+    window.addEventListener('scroll', () => { nav.classList.toggle('is-scrolled', window.scrollY > 55); }, { passive: true });
+    burger.addEventListener('click', () => { mobileNav.classList.toggle('is-open'); });
+    function closeMobileNav() { mobileNav.classList.remove('is-open'); }
+
+    /* ── HERO PARALLAX ──────────────────────────────────────── */
+    const heroParallax = document.getElementById('heroParallax');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY < window.innerHeight) heroParallax.style.transform = `translateY(${window.scrollY * 0.28}px)`;
+    }, { passive: true });
+
+    /* ── SCROLL REVEAL ──────────────────────────────────────── */
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); revealObserver.unobserve(e.target); } });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+    document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+
+    /* ── SECTION DIVIDER ───────────────────────────────────── */
+    const divider = document.getElementById('sectionDivider');
+    if (divider) {
+      new IntersectionObserver((entries) => {
+        entries.forEach(e => { if (e.isIntersecting) { divider.classList.add('is-visible'); } });
+      }, { threshold: 0.5 }).observe(divider);
+    }
+
+    /* ── DRAG-SCROLL PHOTO STRIP ────────────────────────────── */
+    const track = document.getElementById('stripTrack');
+    let dragging = false, startX = 0, startScroll = 0;
+    track.addEventListener('mousedown', e => { dragging = true; startX = e.pageX - track.offsetLeft; startScroll = track.scrollLeft; track.classList.add('is-dragging'); });
+    track.addEventListener('mouseleave', () => { dragging = false; track.classList.remove('is-dragging'); });
+    track.addEventListener('mouseup',    () => { dragging = false; track.classList.remove('is-dragging'); });
+    track.addEventListener('mousemove', e => { if (!dragging) return; e.preventDefault(); track.scrollLeft = startScroll - (e.pageX - track.offsetLeft - startX) * 1.6; });
+  </script>
+
+</body>
+</html>
